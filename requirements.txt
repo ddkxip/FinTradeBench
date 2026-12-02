@@ -1,0 +1,16 @@
+numpy
+pandas
+scipy
+tqdm
+torch
+transformers
+accelerate
+sentence-transformers
+faiss-cpu
+bitsandbytes
+vllm
+openai
+anthropic
+azure-identity
+google-cloud-bigquery
+google-genai

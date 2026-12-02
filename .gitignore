@@ -1,0 +1,69 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Credentials
+.env
+.env.*
+!example.env
+*.pem
+*.key
+credentials.json
+service_account*.json
+
+# Local financial data
+data/
+history/
+financial_raw/
+combined/
+output/
+raw_data/
+SEC_Filings/
+dummy_data/
+
+# Data files and databases
+*.csv
+*.xlsx
+*.xls
+*.parquet
+*.feather
+*.jsonl
+*.sqlite
+*.db
+
+# RAG stores and model checkpoints
+rag_store*/
+*.faiss
+*.index
+*.pkl
+*.pt
+*.pth
+*.safetensors
+checkpoints/
+
+# Generated experiment outputs
+analysis_results*/
+judge_results*/
+logs/
+*.log
+slurm-*.out
+slurm-*.err
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+
+# Operating system and IDE files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
