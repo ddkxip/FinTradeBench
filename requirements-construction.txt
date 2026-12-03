@@ -1,0 +1,12 @@
+numpy
+pandas
+scipy
+tqdm
+openpyxl
+requests
+python-dateutil
+scikit-learn
+krippendorff
+google-auth
+google-api-core
+google-cloud-aiplatform
